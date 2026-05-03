@@ -1,0 +1,22 @@
+{
+  "name": "ms-foundry-a2a-remote-agents",
+  "version": "1.0.0",
+  "description": "Node.js equivalent of Microsoft Learn exercise 09-multi-remote-agents-with-a2a",
+  "main": "run_all.js",
+  "type": "module",
+  "scripts": {
+    "start": "node run_all.js",
+    "title-agent": "node title_agent/server.js",
+    "outline-agent": "node outline_agent/server.js",
+    "routing-agent": "node routing_agent/server.js",
+    "test": "node client.js"
+  },
+  "dependencies": {
+    "@azure/ai-projects": "^1.0.0-beta.3",
+    "@azure/identity": "^4.5.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "uuid": "^11.0.3",
+    "node-fetch": "^3.3.2"
+  }
+}
